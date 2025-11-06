@@ -1,7 +1,7 @@
 function normalizarCalificaciones(arr){
     let max=Math.max(...arr)
     for(let i in arr){
-        arr[i]=arr[i]/a
+        arr[i]=arr[i]/max;
     }
     return arr;
 }
